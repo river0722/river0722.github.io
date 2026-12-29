@@ -1,0 +1,38 @@
+{
+  "name": "river-valley",
+  "description": "River 的像素河谷 · 个人主页、项目与手记",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build && node scripts/build-pages.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "npm run build && playwright test --project=chromium",
+    "test:cross": "npm run build && playwright test",
+    "format": "prettier --write src tests scripts vite.config.ts playwright.config.ts",
+    "format:check": "prettier --check src tests scripts vite.config.ts playwright.config.ts",
+    "bench": "npm run build && node tests/navigation-bench.mjs",
+    "art": "npm run build && node scripts/render-art.mjs && npm run build"
+  },
+  "dependencies": {
+    "@fontsource-variable/space-grotesk": "6.0.0",
+    "@fontsource/jersey-10": "6.0.0",
+    "animejs": "5.1.0",
+    "lucide-react": "1.96.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.66.1",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "prettier": "3.10.3",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "vite-plugin-singlefile": "2.3.4"
+  }
+}

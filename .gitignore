@@ -1,0 +1,21 @@
+node_modules
+.DS_Store
+dist
+.checks
+playwright-report
+test-results
+*.local
+*.log
+
+# Local exports and recordings
+/*.zip
+/preview/*.mp4
+/preview/*.pdf
+/coverage/
+/blob-report/
+*.tsbuildinfo
+
+# Local configuration
+.env
+.env.*
+!.env.example

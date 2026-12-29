@@ -1,0 +1,117 @@
+/* The static edition stays navigable and readable without the app runtime. */
+.site *,
+.site *::before,
+.site *::after {
+  animation: none !important;
+  transition: none !important;
+}
+.site .hero {
+  background: #202059 url('../art/valley.png') 68% center / cover;
+  image-rendering: pixelated;
+}
+.site .cover canvas,
+.site .workspace canvas,
+.site .mini-card canvas {
+  background: #171339 center center / cover;
+}
+.site .card-landscape,
+.site .cover .card-landscape,
+.site .mini-card canvas {
+  background-image: url('../art/valley.png');
+}
+.site .cover .pmac {
+  background-image: url('../art/pmac.png');
+}
+.site .cover .esp32 {
+  background-image: url('../art/esp32.png');
+}
+.site .cover .journal {
+  background-image: url('../art/journal.png');
+}
+.site .workspace .studio {
+  background-image: url('../art/studio.png');
+}
+.site .vista {
+  background-color: #171339;
+  background-position: 67% center;
+  background-size: cover;
+  image-rendering: pixelated;
+}
+.site[data-page='contact'] .vista {
+  background-position: 85% center;
+}
+.site .utilities,
+.site .status-bar,
+.site .scene-controls,
+.site .weather-position,
+.site .horizon,
+.site .star-bank,
+.site .post-search,
+.site .filter-rack,
+.site .copy-wrap,
+.site .steps,
+.site .topics,
+.site .experiment,
+.site .contents,
+.site .reading-progress,
+.site .print-resume,
+.site .editor .paint-panel,
+.site .editor .inkbox > :not(h1),
+.site .letter-space,
+.site .letter-work,
+.site .trail-map,
+.site .vista canvas {
+  display: none !important;
+}
+.site .stamp-station,
+.site .postoffice {
+  display: block;
+}
+.site .editor .inkbox::after,
+.site .postal-title::after {
+  display: block;
+  content: '打开浏览器的 JavaScript 功能后，就能在这里创作和保存图片。';
+  margin-top: 24px;
+  font-size: 18px;
+  line-height: 1.8;
+}
+.site .reading-grid {
+  display: block;
+  max-width: 760px;
+}
+@media (max-width: 760px) {
+  .site .bar-inner {
+    width: 96%;
+  }
+  .site .brand,
+  .site .site-header .nav a svg,
+  .site .nav-optics {
+    display: none;
+  }
+  .site .site-header .nav {
+    position: relative;
+    inset: auto;
+    visibility: visible;
+    opacity: 1;
+    transform: none;
+    pointer-events: auto;
+    overflow: visible;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    padding: 3px;
+    gap: 0;
+  }
+  .site .site-header .nav a {
+    flex: 1;
+    font-size: 16px;
+    min-width: 0;
+    width: auto;
+    padding: 0;
+    height: 44px;
+    justify-content: center;
+  }
+  .site .site-header .nav a:nth-of-type(5) {
+    flex: 1.25;
+  }
+}
